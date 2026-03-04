@@ -1,0 +1,105 @@
+.about {
+  font-family: 'Poppins', sans-serif;
+  color: #13403f;
+  padding: 0;
+}
+
+/* Hero Split Section */
+.about-hero-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: #4e9081;
+  color: white;
+  padding: 60px 20px;
+  gap: 30px;
+}
+
+.hero-text {
+  flex: 1 1 200px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.hero-image {
+  flex: 1 1 200px;
+}
+
+.hero-image img {
+  width: 60%;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Mission / Vision / Values List */
+.about-info-list {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.info-item {
+  margin-bottom: 30px;
+  background: #e0f2f1;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.info-item h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.info-item p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* CTA Section */
+.about-cta {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #3a6c64;
+  color: white;
+  border-radius: 12px;
+  margin: 50px auto;
+  max-width: 800px;
+}
+
+.about-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  padding: 15px 30px;
+  background: #13403f;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.cta-btn:hover {
+  background: #0f302c;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-hero-split {
+    flex-direction: column;
+  }
+
+  .hero-image, .hero-text {
+    flex: 1 1 100%;
+  }
+}

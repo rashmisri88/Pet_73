@@ -1,0 +1,47 @@
+.adopt {
+  padding: 50px;
+  text-align: center;
+  background: #f7f7f7;
+}
+
+.pet-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.pet-card {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.pet-card:hover {
+  transform: translateY(-5px);
+}
+
+.pet-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.pet-card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #4e9081;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.pet-card button:hover {
+  background: #3a6c64;
+}
